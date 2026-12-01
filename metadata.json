@@ -1,0 +1,6 @@
+{
+  "name": "PT. Sekar Jagad — Simulasi Audit 3D Isometric",
+  "description": "Simulasi interaktif 3D Isometric berbasis Three.js untuk praktikum audit siklus persediaan, pergudangan, dan Job Order Costing PT. Sekar Jagad.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

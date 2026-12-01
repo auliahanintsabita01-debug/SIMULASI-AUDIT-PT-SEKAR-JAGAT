@@ -1,0 +1,143 @@
+﻿PT. Sekar Jagad adalah perusahaan manufaktur mebel berbahan dasar kayu yang beroperasi dengan sistem produksi berjenjang serta tata kelola akuntansi berbasis pesanan (job order costing), yang dirancang khusus untuk simulasi operasional dan audit siklus persediaan serta pergudangan.
+Berikut adalah profil dan deskripsi operasional perusahaan secara terperinci untuk keperluan praktikum Mata Kuliah Auditing:
+1. Profil Umum Perusahaan
+* Nama Perusahaan: PT. Sekar Jagad
+* Bidang Usaha: Manufaktur Mebel (Furnitur Kayu)
+* Orientasi Operasional:
+ Produksi berdasarkan pesanan khusus pelanggan (customized order) yang terintegrasi dari penerimaan bahan mentah hingga pengiriman produk jadi ke lokasi pembeli.
+2. Struktur Gudang dan Sistem Persediaan
+Untuk mendukung kelancaran produksi dan mempermudah pengendalian internal, area pergudangan PT. Sekar Jagad dibagi menjadi tiga zona fisik yang terpisah dalam lingkungan operasionalnya:
+   * Gudang Bahan Mentah (Raw Materials Warehouse): Menyimpan Bahan Baku Utama berupa kayu gelondongan/papan kayu olahan dan Bahan Penolong berupa cat kayu serta thinner.
+   * Area/Gudang Barang Setengah Jadi (Work in Process / WIP Area): Zona penyangga (buffer) antar-lini produksi yang menampung komponen kayu hasil pemotongan maupun rangka mebel yang belum melalui tahap akhir.
+   * Gudang Barang Jadi (Finished Goods Warehouse): Area penyimpanan khusus untuk produk mebel yang telah selesai diproduksi, lolos uji kualitas (quality control), dikemas, dan siap dikirimkan kepada pelanggan.
+3. Alur Proses Produksi (3 Tahap)
+Proses transformasi bahan mentah menjadi mebel siap pakai dilakukan melalui tiga departemen produksi secara berurutan:
+   1. Tahap 1: Pemotongan (Cutting): Kayu dari Gudang Bahan Mentah dipotong, diserut, dan dibentuk sesuai dengan spesifikasi desain dan ukuran pesanan.
+   2. Tahap 2: Perakitan (Assembling): Komponen-komponen kayu hasil pemotongan dirakit dan disambungkan menjadi kerangka utuh produk mebel.
+   3. Tahap 3: Penyelesaian Akhir (Finishing): Rangka mebel dihaluskan dan dilapisi menggunakan bahan penolong (cat dan thinner) untuk memberikan warna, perlindungan, serta estetika akhir sebelum dipindahkan ke Gudang Barang Jadi.
+4. Kebijakan Akuntansi dan Siklus Transaksi
+Kebijakan akuntansi PT. Sekar Jagad disusun dengan karakteristik spesifik yang menjadi titik krusial dalam pengujian substantif dan pengujian pengendalian saat audit:
+   * Metode Perhitungan Harga Pokok Produksi: Menggunakan metode Job Order Costing (Harga Pokok Pesanan). Seluruh biaya bahan baku langsung, tenaga kerja langsung, dan overhead pabrik diakumulasikan ke dalam Kartu Harga Pokok Pesanan (Job Cost Sheet) untuk masing-masing nomor pesanan.
+   * Sistem Pencatatan Persediaan & Penjualan:
+   * Pencatatan mutasi persediaan menggunakan Sistem Perpetual (setiap penerimaan dan pemakaian bahan langsung memperbarui kartu stok/buku besar persediaan secara real-time).
+   * Pencatatan transaksi penjualan dilakukan secara Periodik (rekapitulasi penjualan dicatat secara berkala pada akhir periode pelaporan/pengiriman).
+   * Kebijakan Pembelian & Pembayaran:
+   * Pembelian Bahan Baku (Kayu): Dilakukan secara kredit (utang usaha) kepada pemasok utama, sehingga memunculkan siklus utang usaha dan dokumen penerimaan barang (Receiving Report).
+   * Pembelian Bahan Penolong (Cat & Thinner): Dilakukan secara tunai (cash), yang melibatkan pengeluaran kas kecil atau kas operasional langsung saat pembelian.
+   * Kebijakan Penjualan & Pengiriman:
+   * Penjualan kepada pelanggan dapat dilakukan secara tunai maupun kredit.
+   * Syarat penyerahan barang menggunakan FOB Destination (Free on Board Destination), yang berarti hak kepemilikan barang baru berpindah dari PT. Sekar Jagad kepada pembeli pada saat barang tiba di gudang/lokasi pembeli. Selama barang masih dalam perjalanan (goods in transit), barang tersebut tetap menjadi bagian dari persediaan milik PT. Sekar Jagad.
+________________
+
+
+Panduan Visualisasi Simulasi Isometric 3D (Untuk Pengembang/Desainer Praktikum)
+Untuk mempermudah pemetaan alur audit di dalam simulasi visual Isometric 3D, denah pabrik dapat dibagi menjadi alur linier dari kiri ke kanan (atau searah jarum jam):
+   * Zona 1 (Penerimaan & Bahan Mentah): Truk pemasok kayu (jalur kredit) dan mobil box bahan penolong (jalur tunai) membongkar muatan ke Gudang Bahan Mentah (terbagi dua rak: tumpukan kayu dan drum/kaleng cat & thinner).
+   * Zona 2 (Lantai Produksi - 3 Stasiun Kerja):
+   * Stasiun A: Mesin gergaji dan pemotong kayu (Cutting).
+   * Stasiun B: Meja kerja perakitan rangka mebel (Assembling) dengan area WIP di sekitarnya.
+   * Stasiun C: Ruang semprot cat (Spray Booth) untuk tahap Finishing.
+   * Zona 3 (Barang Jadi & Ekspedisi): Gudang Barang Jadi yang terhubung langsung dengan area muat (loading dock) truk pengiriman menuju pelanggan (menandai titik pisah/cut-off pencatatan FOB Destination).
+Berikut adalah panduan terstruktur yang lengkap, rinci, dan siap pakai mengenai Skenario Kasus Audit, Isi Lengkap Dokumen Transaksi Simulasi, serta Alur Interaksi Pengguna (User Flow) untuk praktikum auditing PT. Sekar Jagad dalam format simulasi Isometric 3D.
+________________
+
+
+BAGIAN 1: SKENARIO KASUS AUDIT (4 TEMUAN UTAMA)
+Simulasi berlatar pada saat audit laporan keuangan akhir tahun per 31 Desember 2026. Mahasiswa berperan sebagai Auditor Eksternal yang harus memeriksa kepatuhan pencatatan akuntansi terhadap kebijakan operasional PT. Sekar Jagad.
+Kasus 1: Pelanggaran Pisah Batas Penjualan (Sales Cut-Off - FOB Destination)
+   * Kondisi Sebenarnya: Perusahaan mengirim pesanan mebel (#JOB-104) ke pelanggan di luar kota menggunakan truk ekspedisi pada 30 Desember 2026 dengan syarat FOB Destination (hak milik berpindah saat barang tiba di gudang pembeli). Barang baru tiba di lokasi pelanggan pada 2 Januari 2027.
+   * Kesalahan Pencatatan Klien: Bagian akuntansi langsung mengakui penjualan dan piutang usaha pada 30 Desember 2026 sebesar Rp45.000.000 serta menurunkan saldo Persediaan Barang Jadi (HPP Rp30.000.000).
+   * Asersi yang Dilanggar: Cutoff (Pisah Batas) & Occurrence (Keterjadian).
+Kasus 2: Selisih Stock Opname Persediaan Bahan Baku (Kayu)
+   * Kondisi Sebenarnya: Di Gudang Bahan Mentah, terdapat 8 batang kayu mahoni di bagian bawah tumpukan yang rusak berat akibat rayap dan lembap sehingga tidak layak produksi. Fisik kayu yang layak pakai hanya 112 batang.
+   * Kesalahan Pencatatan Klien: Kartu stok perpetual dan neraca saldo masih mencatat 120 batang (@ Rp1.200.000 = Rp144.000.000). Belum ada berita acara penghapusan barang rusak.
+   * Asersi yang Dilanggar: Existence (Keberadaan) & Valuation (Penilaian).
+Kasus 3: Kesalahan Klasifikasi Biaya Bahan Penolong (Job Order Costing)
+   * Kondisi Sebenarnya: Departemen Finishing menggunakan cat dan thinner senilai Rp3.200.000 khusus untuk menyelesaikan pesanan lemari pakaian (#JOB-105). Hingga 31 Desember 2026, pesanan ini masih berada di area Barang Setengah Jadi (WIP).
+   * Kesalahan Pencatatan Klien: Bagian akuntansi keliru membebankan pemakaian cat dan thinner tersebut langsung ke akun Beban Operasional Umum, padahal seharusnya menambah nilai overhead pabrik pada Persediaan Barang Setengah Jadi (#JOB-105).
+   * Asersi yang Dilanggar: Classification (Klasifikasi) & Accuracy (Keakuratan).
+Kasus 4: Pembelian Tunai Bahan Penolong Belum Dijurnal ke Kas
+   * Kondisi Sebenarnya: Pada 31 Desember 2026 pagi, bagian gudang membeli cat dan thinner secara tunai (cash) senilai Rp4.500.000. Barang sudah masuk gudang dan diinput ke kartu stok perpetual dengan lawan akun sementara (Utang Usaha/Kliring).
+   * Kesalahan Pencatatan Klien: Bukti kas keluar terselip di meja kepala gudang dan belum diserahkan ke kasir/akuntansi, sehingga akun Kas dan Bank belum berkurang sebesar Rp4.500.000.
+   * Asersi yang Dilanggar: Completeness (Kelengkapan).
+________________
+
+
+BAGIAN 2: DOKUMEN TRANSAKSI SIMULASI (SIAP INPUT KE SISTEM)
+Berikut adalah teks isi dokumen virtual yang akan muncul di layar (pop-up UI) ketika mahasiswa mengklik objek-objek di lingkungan Isometric 3D.
+Dokumen 1: Faktur Penjualan (Sales Invoice)
+PT. SEKAR JAGAD | Faktur Penjualan
+   * No. Faktur: SI-2026/104
+   * Tanggal Faktur: 30 Desember 2026
+   * Kepada: PT. Graha Interior (Jakarta)
+   * Syarat Pengiriman: FOB Destination | Termin: Kredit (n/30)
+   * Rincian Barang: 1 Set Meja Makan Jati Klasik (#JOB-104) — Rp45.000.000 (HPP: Rp30.000.000)
+   * Status Sistem Akuntansi: Sudah dijurnal ke Penjualan & Piutang Usaha per 30/12/2026.
+Dokumen 2: Surat Jalan & Bukti Terima (Delivery Order)
+PT. SEKAR JAGAD | Surat Jalan & Bukti Penerimaan Barang
+   * No. Surat Jalan: DO-104 (Ref. Faktur: SI-2026/104)
+   * Tanggal Keluar Gudang: 30 Desember 2026, Pukul 16.00 WIB
+   * Armada: Truk Ekspedisi B-9021-SJ
+   * Tanda Tangan Penerima (PT. Graha Interior): Diterima dalam kondisi baik pada tanggal 2 Januari 2027, Pukul 10.15 WIB.
+Dokumen 3: Kartu Stok Perpetual (Perpetual Inventory Card)
+KARTU STOK GUDANG BAHAN MENTAH
+   * Kode Barang: RM-KY01 | Nama: Kayu Mahoni Papan Grade A
+   * Harga Satuan: Rp1.200.000 / batang
+   * 01 Des 2026: Saldo Awal = 80 batang (Rp96.000.000)
+   * 15 Des 2026: Pembelian Kredit (INV-K/12/089) = +60 batang (Rp72.000.000)
+   * 22 Des 2026: Pemakaian Produksi (#JOB-105) = -20 batang (Rp24.000.000)
+   * 31 Des 2026: Saldo Akhir Tercatat = 120 batang (Rp144.000.000)
+Dokumen 4: Bukti Permintaan Bahan (Materials Requisition Form)
+PT. SEKAR JAGAD | Bukti Permintaan Bahan Produksi
+   * No. MRF: MRF-105 | Tanggal: 28 Desember 2026
+   * Nomor Pesanan: #JOB-105 (Lemari Pakaian 3 Pintu)
+   * Departemen Peminta: Departemen Finishing
+   * Rincian: 10 Kaleng Cat Melamine & 8 Liter Thinner — Total Nilai: Rp3.200.000
+   * Catatan Akuntansi di Pojok Bawah: "Dibebankan ke akun 5201 - Beban Operasional Umum."
+Dokumen 5: Kartu Harga Pokok Pesanan (Job Cost Sheet)
+KARTU HARGA POKOK PESANAN (JOB COST SHEET)
+   * No. Pesanan: #JOB-105 | Status per 31 Des 2026: Barang Setengah Jadi (WIP - Tahap Finishing)
+   * Biaya Bahan Baku Langsung (Kayu): Rp24.000.000
+   * Biaya Tenaga Kerja Langsung: Rp8.500.000
+   * Biaya Overhead Pabrik (Bahan Penolong): Rp0 (Belum dialokasikan)
+   * Total Biaya Tercatat Sementara: Rp32.500.000
+Dokumen 6: Nota Kontan & Bukti Kas Keluar (Cash Voucher)
+TOKO CAT WARNA ABADI | Nota Kontan Tunai
+   * No. Nota / BKK: BKK-12/44 | Tanggal: 31 Desember 2026
+   * Pembeli: PT. Sekar Jagad (Pembelian Tunai Bahan Penolong)
+   * Rincian: 20 Kaleng Cat Melamine & 15 Liter Thinner — Total: Rp4.500.000 (LUNAS TUNAI)
+   * Status Sistem: Sudah diinput ke Kartu Stok Gudang (Lawan akun sementara: Utang Usaha), namun belum dijurnal oleh Kasir.
+________________
+
+
+BAGIAN 3: ALUR INTERAKSI PENGGUNA (USER FLOW) DI SIMULASI ISOMETRIC 3D
+Agar mahasiswa tidak bingung saat menjalankan simulasi, alur interaksi dirancang linier mengikuti alur fisik pabrik dari kiri ke kanan dalam 5 Langkah Sederhana:
+Langkah 1: Ruang Kantor Akuntansi (Briefing & Ambil KKP)
+   * Visual di Layar: Tampilan awal menyorot ruangan kantor di sudut kiri atas pabrik. Meja Kepala Akuntansi berkedip kuning.
+   * Aksi Mahasiswa: Mengklik meja Kepala Akuntansi.
+   * Respon Sistem: Muncul layar pop-up berisi Kebijakan Akuntansi PT. Sekar Jagad dan Neraca Saldo Sebelum Audit. Mahasiswa menekan tombol "Mulai Audit" untuk membuka panel Kertas Kerja Pemeriksaan (KKP) di bagian bawah layar.
+Langkah 2: Zona Gudang Bahan Mentah (Cek Fisik & Pembelian)
+   * Visual di Layar: Kamera bergeser ke Gudang Bahan Mentah. Terlihat 2 rak besar: Rak Kayu dan Rak Cat & Thinner, serta meja kepala gudang.
+   * Aksi Mahasiswa:
+   1. Mengklik Rak Kayu → Sistem menjalankan animasi penghitungan fisik dan memunculkan pesan: "Ditemukan 112 batang kayu layak pakai, dan 8 batang lapuk/rusak rayap." Mahasiswa lalu mengklik papan klip di rak untuk mengambil Kartu Stok Perpetual (RM-KY01).
+   2. Mengklik Meja Kepala Gudang → Mahasiswa menemukan Nota Kontan & BKK-12/44 (Rp4.500.000) yang terselip di map.
+Langkah 3: Zona Lantai Produksi (Telusuri Job Order Costing)
+   * Visual di Layar: Kamera mengikuti jalur produksi melewati ruang pemotongan (Cutting), ruang perakitan (Assembling), hingga bilik semprot cat (Finishing). Terlihat sebuah lemari setengah jadi dengan label tag #JOB-105.
+   * Aksi Mahasiswa:
+   1. Mengklik Lemari Setengah Jadi (#JOB-105) untuk membuka Job Cost Sheet.
+   2. Mengklik Mandor Ruang Finishing untuk mengambil Bukti Permintaan Bahan (MRF-105). Mahasiswa membandingkan kedua dokumen tersebut dan melihat bahwa biaya cat/thinner Rp3.200.000 belum masuk ke Job Cost Sheet.
+Langkah 4: Zona Gudang Barang Jadi & Ekspedisi (Cek Cut-Off)
+   * Visual di Layar: Kamera bergerak ke area Loading Dock di kanan bawah. Terlihat petugas logistik berdiri di dekat tumpukan dokumen pengiriman, dan pada peta mini (mini-map) terlihat ikon truk sedang melaju menuju kota pelanggan.
+   * Aksi Mahasiswa: Mengklik Meja Petugas Logistik untuk mengambil Faktur Penjualan (SI-2026/104) dan Surat Jalan (DO-104). Mahasiswa mencocokkan tanggal tiba barang (2 Januari 2027) dengan aturan FOB Destination.
+Langkah 5: Penyusunan Jurnal Koreksi & Penilaian Akhir (Submit)
+   * Visual di Layar: Kamera kembali ke Ruang Kantor Akuntansi.
+   * Aksi Mahasiswa:
+   1. Membuka tab Jurnal Penyesuaian pada panel KKP di bagian bawah layar.
+   2. Menginput 4 ayat jurnal koreksi berdasarkan bukti-bukti yang telah dikumpulkan ke dalam Tas Bukti Audit.
+   3. Menekan tombol Selesaikan & Kirim Laporan Audit.
+   * Respon Sistem: Sistem langsung menampilkan Skor Nilai Akhir, perbandingan Neraca Saldo Sebelum vs. Sesudah Audit, serta pembahasan otomatis untuk setiap jurnal yang benar maupun salah.
+Apakah Anda memerlukan bantuan tambahan untuk melengkapi modul praktikum ini, seperti:
+   * Tabel lengkap Neraca Lajur (Working Trial Balance) yang berisi angka sebelum audit, penyesuaian, hingga saldo akhir setelah audit?
+   * Lembar Kerja Mahasiswa (LKM) format siap cetak tanpa kunci jawaban untuk dibagikan saat kelas berlangsung?
+   * Panduan spesifikasi teknis untuk pengembang (seperti daftar aset 3D, animasi, dan logika scoring pada Unity/WebGL)?
+Silakan beri tahu bagian mana yang ingin Anda buatkan selanjutnya.
